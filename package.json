@@ -1,0 +1,19 @@
+{
+  "name": "arabic-english-text",
+  "version": "1.0.0",
+  "description": "Fix Arabic, Persian or Hebrew mixed with English and code",
+  "main": "bidi.js",
+  "bin": {
+    "arabic-english-text": "bidi.js"
+  },
+  "files": [
+    "bidi.js"
+  ],
+  "scripts": {
+    "test": "node --test bidi.test.js"
+  },
+  "homepage": "https://osman1159ss-bot.github.io/rtl/",
+  "engines": {
+    "node": ">=18"
+  }
+}
