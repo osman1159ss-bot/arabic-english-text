@@ -2,6 +2,7 @@
   "name": "arabic-english-text",
   "version": "1.0.0",
   "description": "Fix Arabic, Persian or Hebrew mixed with English and code",
+  "license": "MIT",
   "main": "bidi.js",
   "bin": {
     "arabic-english-text": "bidi.js"
